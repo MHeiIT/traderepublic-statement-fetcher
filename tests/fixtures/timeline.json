@@ -1,0 +1,38 @@
+{
+  "pages": [
+    {
+      "items": [
+        {"id": "e1", "timestamp": "2026-12-01T09:12:00.000+0000", "title": "SPAR", "subtitle": "Kartenzahlung",
+         "amount": {"currency": "EUR", "value": -23.45, "fractionDigits": 2}, "status": "EXECUTED", "eventType": "card_successful_transaction"},
+        {"id": "e2", "timestamp": "2026-11-30T23:30:00.000+0000", "title": "Max Mustermann", "subtitle": "Überweisung",
+         "amount": {"currency": "EUR", "value": 1500, "fractionDigits": 2}, "status": "EXECUTED", "eventType": "INCOMING_TRANSFER_DELEGATION"},
+        {"id": "e3", "timestamp": "2026-11-15T10:00:00.000+0000", "title": "BILLA", "subtitle": "Kartenzahlung",
+         "amount": {"currency": "EUR", "value": -7.1, "fractionDigits": 2}, "status": "CANCELED", "eventType": "card_failed_transaction"},
+        {"id": "e4", "timestamp": "2026-11-14T10:00:00.000+0000", "title": "Karte verifiziert", "status": "EXECUTED", "eventType": "card_verification"}
+      ],
+      "cursors": {"after": "c1"}
+    },
+    {
+      "items": [
+        {"id": "e5", "timestamp": "2026-11-02T05:00:00.000+0000", "title": "Helvetia Versicherungen AG", "subtitle": "Lastschrift",
+         "amount": {"currency": "EUR", "value": -21.12, "fractionDigits": 2}, "status": "EXECUTED", "eventType": "PAYMENT_OUTBOUND_SEPA_DIRECT_DEBIT"},
+        {"id": "e6", "timestamp": "2026-11-01T00:30:00.000+0000", "title": "Zinsen", "subtitle": "",
+         "amount": {"currency": "EUR", "value": 3.07, "fractionDigits": 2}, "status": "EXECUTED", "eventType": "INTEREST_PAYOUT"},
+        {"id": "e7", "timestamp": "2026-10-31T10:00:00.000+0000", "title": "Old", "subtitle": "",
+         "amount": {"currency": "EUR", "value": -1, "fractionDigits": 2}, "status": "EXECUTED", "eventType": "card_successful_transaction"}
+      ],
+      "cursors": {"after": "c2"}
+    }
+  ],
+  "details": {
+    "e2": {"id": "e2", "sections": [{"title": "Übersicht", "data": [
+      {"title": "Von", "detail": {"text": "Max Mustermann"}},
+      {"title": "IBAN", "detail": {"text": "AT26 3834 7000 0304 7339"}},
+      {"title": "Verwendungszweck", "detail": {"text": "Miete + Budget"}}
+    ]}]},
+    "e5": {"id": "e5", "sections": [{"title": "Übersicht", "data": [
+      {"title": "Mandat", "detail": {"text": "EM/30/4002675658/00001"}},
+      {"title": "Gläubiger", "detail": {"text": "AT801200000660728007"}}
+    ]}]}
+  }
+}
