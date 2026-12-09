@@ -1,0 +1,15 @@
+__pycache__/
+*.pyc
+*.egg-info/
+.venv/
+.pytest_cache/
+build/
+dist/
+
+# Session cookies and exports contain personal data
+.tr-session/
+*.cookies.txt
+exports/
+*.csv
+*.json
+!tests/fixtures/*.json
